@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/maciejkiedrowski/Coding/cpp-practice/leetcode/Search_in_Rotated_Sorted_array'
+relocations:     []
+...
