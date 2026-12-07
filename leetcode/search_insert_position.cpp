@@ -5,18 +5,25 @@ class Solution {
    public:
     int searchInsert(std::vector<int>& nums, int target) {
         for (int i = 0; i < nums.size(); i++) {
-            if (target <= nums[i]) {
+            if (nums[i] == target) {
+                return i;
+            } else if (nums[i] > target) {
                 return i;
             }
-        };
-        return static_cast<int>(nums.size());
-    };
+        }
+        return nums.size();
+    }
 };
 
 int main() {
+    std::vector<int> numbers = {
+        1,
+        3,
+        5,
+        6,
+    };
+    int target = 7;
     Solution s1;
-    int target = 2;
-    std::vector<int> nums = {1, 3, 5, 6};
-    std::cout << s1.searchInsert(nums, target);
+    std::cout << s1.searchInsert(numbers, target);
     return 0;
 }
